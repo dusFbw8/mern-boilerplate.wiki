@@ -15,7 +15,10 @@ PING bing.com (127.0.0.1) 56(84) bytes of data.`
 ... [ctrl-c]
 ```
 
-It is also possible to use `sudo nano /etc/hosts` and add the line `127.0.0.1 bing.com` manuall at the end.
+It is also possible to use `sudo nano /etc/hosts` and add the line `127.0.0.1 bing.com` manually at the end.
 
 In order to use this with your react application you need to start the dev-server with:
+
 `HOST=bing.com npm run devel`
+
+After that go to [fake bing.com](http://bing.com:3000/)
