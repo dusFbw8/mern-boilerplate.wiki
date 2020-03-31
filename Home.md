@@ -24,6 +24,8 @@ In order to use this with your react application you need to start the dev-serve
 After that go to [fake bing.com](http://bing.com:3000/)
 
 ## Example for sharing devserver on port 3000:
+Working in a distrubuted environment can be difficult. One of the main issues is that using live share, you can actually work on one living project with your team, but sharing the dev-server does turn out to be a problem. To work around this you can use my server to build a "tunnel" from the Teamlead's machine to your own. This will feel just like developing on your local machine. In the example below you can access the remote dev-server via [http://localhost:3000](the normal address).
+
 Host (the one with the devserver running):
 ```ShellScript
 ssh -4 -R3000:127.0.0.1:3000 ssh-tunnel@suntzu.hktr.de
