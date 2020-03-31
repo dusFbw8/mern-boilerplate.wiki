@@ -22,3 +22,13 @@ In order to use this with your react application you need to start the dev-serve
 `HOST=bing.com npm run devel`
 
 After that go to [fake bing.com](http://bing.com:3000/)
+
+## Example for sharing devserver on port 3000:
+Host (the one with the devserver running):
+```ShellScript
+ssh -4 -R3000:127.0.0.1:3000 ssh-tunnel@suntzu.hktr.de
+```
+Client (the one joining with LiveShare):
+```ShellScript
+ssh -4 -L3000:127.0.0.1:3000 ssh-tunnel@suntzu.hktr.de
+```
