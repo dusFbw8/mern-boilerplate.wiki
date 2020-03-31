@@ -34,3 +34,19 @@ Client (the one joining with LiveShare):
 ```ShellScript
 ssh -4 -L3000:127.0.0.1:3000 ssh-tunnel@suntzu.hktr.de
 ```
+
+## GIT workflow for a shared master branch
+This workflow makes sense if using feature branches is too much overhead.
+### To get changes
+```ShellScript
+git stash     # save all local changes to a stash
+git pull      # get changes from github
+git stash pop # apply local changes again
+```
+### To push changes
+just use the normal workflow:
+```ShellScript
+git add src
+git commit -m "message"
+git push
+```
